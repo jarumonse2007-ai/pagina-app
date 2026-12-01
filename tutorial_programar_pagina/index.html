@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es-mx">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROGRAMACIÓN MOVIL | MOVILFACIL</title>
+    <link rel="stylesheet" href="estilos.css"
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">MOVIL<span>FACIL</span></a>
+
+    <nav>
+        <button id="botonTema" class="theme-button">
+    🌙 Modo oscuro
+</button>
+        <a href="index.html">Inicio</a>
+        <a href="#temas">Temas</a>
+        <a href="#nosotros">Acerca de</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="tag">TECNOLOGÍA · INNOVACIÓN · APRENDIZAJE</span>
+
+        <h1>
+            Descubre lo facil que es la programación
+            <span>Programación Móvil</span>
+        </h1>
+
+        <p>
+            Aprende sobre las herramientas, tecnologías y conceptos
+            que hacen posible el desarrollo de aplicaciones móviles.
+        </p>
+
+        <a href="#temas" class="btn">Explorar temas →</a>
+    </div>
+
+    <div class="hero-visual">
+        <div class="phone">
+            <div class="phone-screen">
+                <div class="phone-camera"></div>
+                <span class="phone-icon">📱</span>
+                <h3>MOVILFACIL</h3>
+                <p>El futuro está en tus manos</p>
+                <div class="phone-line"></div>
+                <div class="phone-line short"></div>
+            </div>
+        </div>
+        <div class="floating-icon icon-one">💻</div>
+        <div class="floating-icon icon-two">⚡</div>
+    </div>
+</section>
+
+<section class="intro" id="nosotros">
+    <span class="tag">BIENVENIDO A MOVILFACIL</span>
+    <h2>Aprende algo nuevo cada día</h2>
+    <p>
+        Explora los fundamentos del desarrollo móvil mediante
+        siete temas diseñados para ampliar tus conocimientos.
+    </p>
+</section>
+
+<section class="topics" id="temas">
+
+    <div class="section-heading">
+        <span class="tag">CONTENIDO EDUCATIVO</span>
+        <h2>Explora nuestros temas</h2>
+        <p>Selecciona un tema para comenzar a aprender.</p>
+    </div>
+<!-- PANEL DE PROGRESO -->
+
+<section class="progress-panel">
+
+    <h2>Mi progreso de aprendizaje</h2>
+
+    <p>Descubre cuánto has avanzado en MOBILETECH.</p>
+
+    <div class="progress-info">
+        <span>Tu avance</span>
+        <span id="porcentajeProgreso">0%</span>
+    </div>
+
+    <div class="progress-background">
+        <div id="progresoGeneral"></div>
+    </div>
+
+    <p id="temasCompletados">0 de 7 temas visitados</p>
+
+    <div id="listaProgreso" class="progress-topics">
+
+    </div>
+
+</section>
+    <div class="topic-grid" id="listaTemas">
+
+        <a href="temas/tema1.html" class="topic-card">
+            <div class="topic-icon">🔄</div>
+            <span class="number">01</span>
+            <h3>Control de versiones</h3>
+            <p>Conoce cómo administrar los cambios en los proyectos.</p>
+            <span class="more">Explorar tema →</span>
+        </a>
+
+        <a href="temas/tema2.html" class="topic-card">
+            <div class="topic-icon">🗄️</div>
+            <span class="number">02</span>
+            <h3>Persistencia y acceso a datos</h3>
+            <p>Aprende cómo almacenar y consultar información.</p>
+            <span class="more">Explorar tema →</span>
+        </a>
+
+        <a href="temas/tema3.html" class="topic-card">
+            <div class="topic-icon">📡</div>
+            <span class="number">03</span>
+            <h3>Gestión de sensores</h3>
+            <p>Descubre cómo funcionan los sensores móviles.</p>
+            <span class="more">Explorar tema →</span>
+        </a>
+
+        <a href="temas/tema4.html" class="topic-card">
+            <div class="topic-icon">🎬</div>
+            <span class="number">04</span>
+            <h3>Recursos multimedia</h3>
+            <p>Integra imágenes, audio y video en aplicaciones.</p>
+            <span class="more">Explorar tema →</span>
+        </a>
+
+        <a href="temas/tema5.html" class="topic-card">
+            <div class="topic-icon">🔔</div>
+            <span class="number">05</span>
+            <h3>Servicios y notificaciones</h3>
+            <p>Conoce los servicios y las notificaciones móviles.</p>
+            <span class="more">Explorar tema →</span>
+        </a>
+
+        <a href="temas/tema6.html" class="topic-card">
+            <div class="topic-icon">🧩</div>
+            <span class="number">06</span>
+            <h3>Librerías y toolkits</h3>
+            <p>Explora herramientas que facilitan el desarrollo.</p>
+            <span class="more">Explorar tema →</span>
+        </a>
+
+        <a href="temas/tema7.html" class="topic-card">
+            <div class="topic-icon">🛡️</div>
+            <span class="number">07</span>
+            <h3>Depuración y seguridad</h3>
+            <p>Aprende a detectar errores y proteger aplicaciones.</p>
+            <span class="more">Explorar tema →</span>
+        </a>
+
+    </div>
+    <div class="search-container">
+    <h2>¿Qué tema quieres aprender?</h2>
+    <input 
+        type="text" 
+        id="buscadorTemas" 
+        placeholder="Buscar un tema..."
+    >
+    </div>
+    <div class="font-controls">
+    <span>Tamaño de letra:</span>
+
+    <button onclick="cambiarLetra('pequena')">A-</button>
+
+    <button onclick="cambiarLetra('normal')">A</button>
+
+    <button onclick="cambiarLetra('grande')">A+</button>
+</div>
+
+</section>
+
+<footer>
+    <a href="index.html" class="logo">MOVIL<span>FACIL</span></a>
+    <p>Aprendiendo hoy, creando el futuro.</p>
+    <p class="copyright">© 2026 MOVILFACIL| Proyecto educativo</p>
+</footer>
+<script src="script.jss"></script>
+</body>
+</html>
+    <button id="volverArriba" title="Volver arriba">
+    ↑
+</button>
+<script src="script.js"></script>
+</body>
+</html>
