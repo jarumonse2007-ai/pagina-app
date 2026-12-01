@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es-mx">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios y notificaciones</title>
+     <link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+   
+    <div class="progress-container">
+    <div id="barraProgreso"></div>
+</div>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">MOVILFACIL</h2>
+        <div class="nav-links">
+            <a href="../index.html">Inicio</a>
+            <a href="../index.html#temas">Temas</a>
+        </div>
+    </nav>
+</header>
+
+<section class="topic-hero">
+    <h1>Servicios y notificaciones</h1>
+    <p>Aprende cómo las aplicaciones realizan tareas y mantienen informado al usuario.</p>
+</section>
+
+<main class="lesson">
+    <div class="font-controls">
+    <span>Tamaño de letra:</span>
+    <button onclick="cambiarLetra('pequena')">A-</button>
+    <button onclick="cambiarLetra('normal')">A</button>
+    <button onclick="cambiarLetra('grande')">A+</button>
+</div>
+
+    <section class="lesson-card">
+        <h2>¿Qué son los servicios y las notificaciones?</h2>
+        <p>
+            Los servicios permiten que una aplicación realice determinadas
+            tareas sin depender directamente de una pantalla abierta.
+            Las notificaciones son mensajes que informan al usuario
+            sobre eventos o actualizaciones.
+        </p>
+    </section>
+    <section class="lesson-card">
+    <h2>Tipos de servicios y notificaciones</h2>
+    <p>Las aplicaciones móviles utilizan servicios para realizar tareas y notificaciones para mantener informado al usuario.</p>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <span>🔔</span>
+            <h3>Notificaciones push</h3>
+            <p>Envían avisos al dispositivo aunque la aplicación no esté abierta.</p>
+        </div>
+
+        <div class="service-card">
+            <span>⏰</span>
+            <h3>Notificaciones locales</h3>
+            <p>Permiten programar recordatorios directamente desde el dispositivo.</p>
+        </div>
+
+        <div class="service-card">
+            <span>📍</span>
+            <h3>Servicios de ubicación</h3>
+            <p>Utilizan el GPS para obtener la ubicación del dispositivo.</p>
+        </div>
+
+        <div class="service-card">
+            <span>🔄</span>
+            <h3>Servicios en segundo plano</h3>
+            <p>Realizan determinadas tareas sin mantener la aplicación en primer plano.</p>
+        </div>
+
+    </div>
+</section>
+<section class="lesson-card">
+    <h2>¿Cómo funciona una notificación?</h2>
+    <p>Una notificación pasa por diferentes etapas antes de llegar al usuario.</p>
+
+    <div class="notification-flow">
+
+        <div class="notification-step">
+            <span>⚙️</span>
+            <h3>1. Evento</h3>
+            <p>Ocurre una acción dentro de la aplicación.</p>
+        </div>
+
+        <div class="notification-arrow">↓</div>
+
+        <div class="notification-step">
+            <span>📡</span>
+            <h3>2. Servicio</h3>
+            <p>El sistema procesa y prepara la notificación.</p>
+        </div>
+
+        <div class="notification-arrow">↓</div>
+
+        <div class="notification-step">
+            <span>🔔</span>
+            <h3>3. Notificación</h3>
+            <p>El dispositivo recibe y muestra el aviso.</p>
+        </div>
+
+        <div class="notification-arrow">↓</div>
+
+        <div class="notification-step">
+            <span>👤</span>
+            <h3>4. Usuario</h3>
+            <p>El usuario consulta el mensaje recibido.</p>
+        </div>
+
+    </div>
+</section>
+
+    <section class="lesson-card">
+        <h2>Características principales</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <h3>Actividad</h3>
+                <p>Permiten realizar tareas en segundo plano cuando corresponde.</p>
+            </div>
+            <div class="feature">
+                <h3>Comunicación</h3>
+                <p>Informan sobre eventos importantes.</p>
+            </div>
+            <div class="feature">
+                <h3>Actualización</h3>
+                <p>Ayudan a mantener informado al usuario.</p>
+            </div>
+            <div class="feature">
+                <h3>Organización</h3>
+                <p>Gestionan tareas y avisos de la aplicación.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-card">
+        <h2>Tipos de servicios y notificaciones</h2>
+        <div class="type-item">
+            <h3>1. Servicios en primer plano</h3>
+            <p>Realizan tareas que el usuario puede identificar, como reproducir audio.</p>
+        </div>
+        <div class="type-item">
+            <h3>2. Trabajo en segundo plano</h3>
+            <p>Permite ejecutar tareas programadas o diferibles.</p>
+        </div>
+        <div class="type-item">
+            <h3>3. Notificaciones locales</h3>
+            <p>Se generan desde el propio dispositivo.</p>
+        </div>
+        <div class="type-item">
+            <h3>4. Notificaciones push</h3>
+            <p>Se envían desde un servidor mediante un servicio de mensajería.</p>
+        </div>
+    </section>
+
+    <section class="lesson-card">
+        <h2>¿Cómo funcionan?</h2>
+        <div class="steps">
+            <div class="step">
+                <h3>01. Evento</h3>
+                <p>Ocurre una acción o se programa una tarea.</p>
+            </div>
+            <div class="step">
+                <h3>02. Procesamiento</h3>
+                <p>La aplicación gestiona el evento.</p>
+            </div>
+            <div class="step">
+                <h3>03. Generación</h3>
+                <p>Se prepara una notificación si es necesario.</p>
+            </div>
+            <div class="step">
+                <h3>04. Aviso</h3>
+                <p>El usuario recibe la información.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-card">
+        <h2>Herramientas y tecnologías</h2>
+        <div class="tool-grid">
+            <div class="tool">
+                <h3>WorkManager</h3>
+                <p>Administra tareas que pueden ejecutarse de manera diferida.</p>
+            </div>
+            <div class="tool">
+                <h3>NotificationManager</h3>
+                <p>Permite administrar las notificaciones del sistema.</p>
+            </div>
+            <div class="tool">
+                <h3>Firebase Cloud Messaging</h3>
+                <p>Permite enviar mensajes y notificaciones a dispositivos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-card">
+        <h2>Ejemplos de uso</h2>
+        <ul>
+            <li>Recordatorios de tareas.</li>
+            <li>Avisos de mensajes recibidos.</li>
+            <li>Actualizaciones de aplicaciones.</li>
+            <li>Reproducción de música.</li>
+        </ul>
+    </section>
+
+    <section class="lesson-card">
+        <h2>Importancia</h2>
+        <p>
+            Los servicios y las notificaciones permiten mejorar la
+            comunicación entre una aplicación y sus usuarios, además
+            de facilitar la realización de tareas programadas.
+        </p>
+    </section>
+
+    <section class="references">
+        <h2>Referencias</h2>
+        <ul>
+            <li><a href="https://developer.android.com/develop/background-work" target="_blank">Android Developers - Background Work</a></li>
+            <li><a href="https://developer.android.com/develop/ui/views/notifications" target="_blank">Android Developers - Notifications</a></li>
+            <li><a href="https://firebase.google.com/docs/cloud-messaging" target="_blank">Firebase Cloud Messaging</a></li>
+        </ul>
+    </section>
+
+    <nav class="lesson-navigation">
+        <a href="tema4.html">← Tema anterior</a>
+        <a href="../index.html">Volver al inicio</a>
+        <a href="tema6.html">Siguiente tema →</a>
+    </nav>
+
+</main>
+
+<footer>
+    <p>© 2026 MOVILFACIL | Aprende Programación Móvil</p>
+</footer>
+<script src="../script.js"></script>
+</body>
+</html>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es-mx">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de sensores</title>
+     <link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+    
+<div class="progress-container">
+    <div id="barraProgreso"></div>
+</div>
+<header>
+    <nav class="navbar">
+        <h2 class="logo">MOVILFACIL</h2>
+        <div class="nav-links">
+            <a href="../index.html">Inicio</a>
+            <a href="../index.html#temas">Temas</a>
+        </div>
+    </nav>
+</header>
+
+<section class="topic-hero">
+    <h1>Gestión de sensores</h1>
+    <p>Conoce cómo los dispositivos móviles detectan e interpretan su entorno.</p>
+</section>
+
+<main class="lesson">
+<div class="font-controls">
+    <span>Tamaño de letra:</span>
+    <button onclick="cambiarLetra('pequena')">A-</button>
+    <button onclick="cambiarLetra('normal')">A</button>
+    <button onclick="cambiarLetra('grande')">A+</button>
+</div>
+    <section class="lesson-card">
+        <h2>¿Qué es la gestión de sensores?</h2>
+        <p>
+            Es el proceso mediante el cual una aplicación móvil utiliza
+            los sensores de un dispositivo para obtener información del
+            entorno o de los movimientos del usuario.
+        </p>
+        <p>
+            Estos sensores permiten que las aplicaciones respondan a
+            diferentes situaciones, como girar la pantalla, detectar
+            movimiento o identificar una ubicación.
+        </p>
+    </section>
+<section class="lesson-card">
+    <h2>Tipos de sensores en dispositivos móviles</h2>
+    <p>Los sensores permiten que el celular detecte movimientos, ubicación y condiciones del entorno.</p>
+
+    <div class="sensor-grid">
+        <div class="sensor-card">
+            <span>📍</span>
+            <h3>GPS</h3>
+            <p>Permite conocer la ubicación geográfica del dispositivo.</p>
+        </div>
+
+        <div class="sensor-card">
+            <span>📱</span>
+            <h3>Acelerómetro</h3>
+            <p>Detecta movimientos y cambios de velocidad.</p>
+        </div>
+
+        <div class="sensor-card">
+            <span>🧭</span>
+            <h3>Giroscopio</h3>
+            <p>Identifica la orientación y rotación del celular.</p>
+        </div>
+
+        <div class="sensor-card">
+            <span>☀️</span>
+            <h3>Sensor de luz</h3>
+            <p>Mide la iluminación del ambiente.</p>
+        </div>
+    </div>
+</section>
+    <section class="lesson-card">
+        <h2>Características principales</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <h3>Detección</h3>
+                <p>Identifican cambios físicos del entorno.</p>
+            </div>
+            <div class="feature">
+                <h3>Precisión</h3>
+                <p>Proporcionan datos que las aplicaciones pueden procesar.</p>
+            </div>
+            <div class="feature">
+                <h3>Respuesta</h3>
+                <p>Permiten que la aplicación reaccione a los cambios.</p>
+            </div>
+            <div class="feature">
+                <h3>Integración</h3>
+                <p>Se utilizan junto con otras funciones del dispositivo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-card">
+        <h2>Tipos de sensores</h2>
+        <div class="type-item">
+            <h3>1. Sensores de movimiento</h3>
+            <p>Detectan movimientos y cambios de orientación.</p>
+            <p>Ejemplos: acelerómetro y giroscopio.</p>
+        </div>
+        <div class="type-item">
+            <h3>2. Sensores de posición</h3>
+            <p>Ayudan a identificar orientación o ubicación.</p>
+            <p>Ejemplos: magnetómetro y GPS.</p>
+        </div>
+        <div class="type-item">
+            <h3>3. Sensores ambientales</h3>
+            <p>Detectan condiciones del entorno.</p>
+            <p>Ejemplos: sensor de luz, presión y temperatura.</p>
+        </div>
+    </section>
+
+    <section class="lesson-card">
+        <h2>¿Cómo funcionan?</h2>
+        <div class="steps">
+            <div class="step">
+                <h3>01. Detección</h3>
+                <p>El sensor identifica un cambio.</p>
+            </div>
+            <div class="step">
+                <h3>02. Obtención de datos</h3>
+                <p>El dispositivo recibe la información.</p>
+            </div>
+            <div class="step">
+                <h3>03. Procesamiento</h3>
+                <p>La aplicación interpreta los datos.</p>
+            </div>
+            <div class="step">
+                <h3>04. Respuesta</h3>
+                <p>La aplicación realiza una acción.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-card">
+        <h2>Herramientas y tecnologías</h2>
+        <div class="tool-grid">
+            <div class="tool">
+                <h3>Android Sensor Framework</h3>
+                <p>Permite acceder a los sensores disponibles en Android.</p>
+            </div>
+            <div class="tool">
+                <h3>GPS</h3>
+                <p>Permite obtener información de ubicación.</p>
+            </div>
+            <div class="tool">
+                <h3>Location Services</h3>
+                <p>Facilita el acceso a los servicios de ubicación.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="lesson-card">
+        <h2>Ejemplos de uso</h2>
+        <ul>
+            <li>Aplicaciones de mapas y navegación.</li>
+            <li>Juegos que responden al movimiento.</li>
+            <li>Rotación automática de pantalla.</li>
+            <li>Aplicaciones de actividad física.</li>
+        </ul>
+    </section>
+
+    <section class="lesson-card">
+        <h2>Importancia</h2>
+        <p>
+            La gestión de sensores permite desarrollar aplicaciones
+            interactivas e inteligentes. Gracias a ellos, los dispositivos
+            pueden adaptarse a los movimientos y condiciones del usuario.
+        </p>
+    </section>
+
+    <section class="references">
+        <h2>Referencias</h2>
+        <ul>
+            <li><a href="https://developer.android.com/develop/sensors-and-location/sensors" target="_blank">Android Developers - Sensors</a></li>
+            <li><a href="https://developer.android.com/develop/sensors-and-location/location" target="_blank">Android Developers - Location</a></li>
+        </ul>
+    </section>
+
+    <nav class="lesson-navigation">
+        <a href="tema2.html">← Tema anterior</a>
+        <a href="../index.html">Volver al inicio</a>
+        <a href="tema4.html">Siguiente tema →</a>
+    </nav>
+
+</main>
+
+<footer>
+    <p>© 2026 MOVIOLFACIL | Aprende Programación Móvil</p>
+</footer>
+<script src="../script.js"></script>
+</body>
+</html>
+</body>
+</html>
